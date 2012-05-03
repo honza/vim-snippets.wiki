@@ -12,3 +12,6 @@ https://github.com/rbonvall/snipmate-snippets-bib
 
 ### Fortran 95
 https://github.com/rbonvall/snipmate-snippets-fortran95
+
+### CUDA
+https://github.com/cmaureir/snipmate-snippets-cuda
