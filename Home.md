@@ -5,5 +5,10 @@ Welcome to the snipmate-snippets wiki!
 Other snippet bundles are available that provide extra snippets:
 
 ### PHP
-
 https://github.com/Stubbs/snipmate-phpunit-snippets
+
+### BibTeX
+https://github.com/rbonvall/snipmate-snippets-bib
+
+### Fortran 95
+https://github.com/rbonvall/snipmate-snippets-fortran95
