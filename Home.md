@@ -10,6 +10,9 @@ https://github.com/rbonvall/snipmate-snippets-bib
 ### CUDA
 https://github.com/cmaureir/snipmate-snippets-cuda
 
+### RST
+https://github.com/cmaureir/snipmate-snippets-rst
+
 ### Fortran 95
 https://github.com/rbonvall/snipmate-snippets-fortran95
 
