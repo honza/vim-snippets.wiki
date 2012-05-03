@@ -4,14 +4,14 @@ Welcome to the snipmate-snippets wiki!
 
 Other snippet bundles are available that provide extra snippets:
 
-### PHP
-https://github.com/Stubbs/snipmate-phpunit-snippets
-
 ### BibTeX
 https://github.com/rbonvall/snipmate-snippets-bib
+
+### CUDA
+https://github.com/cmaureir/snipmate-snippets-cuda
 
 ### Fortran 95
 https://github.com/rbonvall/snipmate-snippets-fortran95
 
-### CUDA
-https://github.com/cmaureir/snipmate-snippets-cuda
+### PHP
+https://github.com/Stubbs/snipmate-phpunit-snippets
