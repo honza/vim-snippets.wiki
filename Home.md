@@ -18,3 +18,6 @@ https://github.com/rbonvall/snipmate-snippets-fortran95
 
 ### PHP
 https://github.com/Stubbs/snipmate-phpunit-snippets
+
+### Concrete5
+https://github.com/mkly/concrete5.snippets
